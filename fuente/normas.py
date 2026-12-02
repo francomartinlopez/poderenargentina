@@ -85,6 +85,9 @@ NORMAS = [
     ("ar-rg-5928", "RG ARCA 5928/2026", "2026-11-25", "ARCA", "AR", TODOS,
      "Redefine las condiciones para que un empleador cuente como mipyme en el Fondo de Asistencia Laboral e incorpora a las cooperativas (sustituye el art. 2 de la RG 5907).",
      "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion-general/resolucion-general-5928-2026/"),
+    ("ar-rg-5930", "RG ARCA 5930/2026", "2026-11-30", "ARCA", "AR", ["com", "ind"],
+     "Prorroga hasta el 18/12/2026 la vigencia de la solvencia acreditada con garantías de los operadores inscriptos en los Registros Especiales Aduaneros.",
+     "https://www.boletinoficial.gob.ar/detalleAviso/primera/351041/20261130"),
     # ── Nación: BCRA ──
     ("ar-bcra-a8426", "Comunicación A 8426", "2026-04-23", "BCRA", "AR", ["ene", "min", "ind"],
      "Acceso al mercado de cambios para los proyectos adheridos al RIGI.",
@@ -95,6 +98,9 @@ NORMAS = [
     ("ar-bcra-a8481", "Comunicación A 8481", "2026-09-14", "BCRA", "AR", TODOS,
      "Actualiza el texto ordenado de Exterior y Cambios.",
      "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8481.pdf"),
+    ("ar-bcra-a8512", "Comunicación A 8512", "2026-11-30", "BCRA", "AR", ["ene", "min", "ind"],
+     "Cambia las reglas de ingreso de divisas a favor de los vehículos de proyecto único del RIGI: amplía los aportantes admitidos y exige transferir los fondos a una cuenta en el país en cinco días hábiles.",
+     "https://www.cira.org.ar/es/servicios/normativas-servicios/comunicacion/comunicacion-a-8512-2026/"),
     # ── Nación: Comercio e Industria, Energía y Minería ──
     ("ar-res-siyc-52", "Resolución SIyC 52/2026", "2026-02-27", "Secretaría de Industria y Comercio", "AR", ["ind", "com"],
      "Deroga la Resolución 171/2014 sobre importación temporaria.",
@@ -187,6 +193,9 @@ NORMAS = [
     ("62-ley-5805", "Ley 5805", "2025-09-01", "Legislatura de Río Negro", "62", ["ene", "min", "ind", "cons", "com"],
      "Régimen de promoción y desarrollo de proveedores rionegrinos (compre local), aplicable también a proyectos del RIGI.",
      "https://web.legisrn.gov.ar/legislativa/legislacion/documento?id=11059"),
+    ("62-impositiva-2027", "Ley Impositiva 2027 (sin número publicado)", "2026-11-26", "Legislatura de Río Negro", "62", TODOS,
+     "Ley Impositiva 2027: mantiene las alícuotas de Ingresos Brutos y actualiza 30% Automotor e Inmobiliario; se aprobó también la reforma de la base de cálculo de Ingresos Brutos.",
+     "https://www.adnsur.com.ar/politica/rio-negro-aprobo-el-presupuesto-2027-con-el-voto-del-peronismo-sorista-y-el-rechazo-del-sector-de-donate_a6b09d7780c00c3cae3d1beae"),
     # Mendoza
     ("50-rg-atm-27", "RG ATM 27/2026", "2026-06-11", "Administración Tributaria Mendoza", "50", ["com"],
      "Obliga a discriminar Ingresos Brutos en los comprobantes desde octubre (Ley 9655).",
@@ -194,6 +203,9 @@ NORMAS = [
     ("50-ley-hidrocarburos", "Ley 9744", "2026-11-10", "Legislatura de Mendoza", "50", ["ene"],
      "Nueva ley de hidrocarburos, que deroga las leyes 7526 y 9137: regalía de referencia de 15% con oferta de los interesados, incentivos para campos maduros y no convencionales, y más multas ambientales.",
      "https://abogados.com.ar/la-nueva-ley-de-hidrocarburos-de-mendoza-y-el-regimen-federal/40496"),
+    ("50-impositiva-2027", "Ley Impositiva 2027 (sin número publicado)", "2026-12-01", "Legislatura de Mendoza", "50", TODOS,
+     "Ley Impositiva 2027 de la provincia, sancionada junto con la Ley de Avalúo y el Presupuesto 2027.",
+     "https://www.elsol.com.ar/mendoza/el-senado-aprobo-el-presupuesto-2027-y-las-leyes-impositivas-que-envio-cornejo/"),
     # San Juan
     ("70-ley-2827-m", "Ley 2827-M", "2026-07", "Legislatura de San Juan", "70", ["min", "ind", "com"],
      "Ley de Desarrollo Local Minero: metas de 80% de empleo local y 60% de proveedores sanjuaninos en los proyectos mineros, registro RE.PRO.MIN. y certificados de crédito fiscal.",

@@ -1,5 +1,8 @@
 # Cambios
 
+## 02/12/2026 (normas, carga semanal)
+- Normas, carga semanal: 4 normas nuevas. Nación: RG ARCA 5930/2026 (prórroga al 18/12/2026 de la solvencia con garantías de los operadores aduaneros) y Comunicación A 8512 del BCRA (ingreso de divisas de los vehículos del RIGI). Río Negro: Ley Impositiva 2027 (sancionada el 26/11/2026, sin número publicado). Mendoza: Ley Impositiva 2027 (sancionada el 1/12/2026, sin número publicado). Sin cambios de funcionarios. No se encontró todavía el número de las leyes sin número publicado (Neuquén, Impositiva 2027 y tierras bajo riego; Buenos Aires, sudoeste; Chubut, convenio con YPF; Santa Cruz, incentivos petroleros; Neuquén capital, Parque Industrial). Santa Fe (Tributaria 2027), Córdoba (paquete 2027), Buenos Aires (Impositiva 2027) y el Presupuesto nacional 2027 siguen en trámite y no se cargan. 81 normas.
+
 ## 27/11/2026 (Marco)
 - Página nueva «Marco» en el menú: el texto completo (el eje internacional desde 1991, la Argentina en ese marco, el largo plazo, lo que se le discute, la tesis, cómo se gobierna, el marco teórico, cómo se mide, resguardos y cómo se lee), editable en `fuente/marco.md`; el generador lo convierte en `data/marco.html`.
 - El gráfico de participación electoral 1946–2025 va dentro del texto del Marco, en «El padrón que se va», y sale de la página «Elecciones».
