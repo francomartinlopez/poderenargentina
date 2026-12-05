@@ -157,6 +157,9 @@ NORMAS = [
     ("02-ley-6927", "Ley 6927", "2025-12-19", "Legislatura de la Ciudad de Buenos Aires", "02", TODOS,
      "Ley Impositiva 2026 (ex Ley Tarifaria): alícuotas de Ingresos Brutos y valores de tasas.",
      "https://www.colegio-escribanos.org.ar/noticias/2025_12_19_CABA-6927-LEY-TARIFARIA.pdf"),
+    ("02-tarifaria-2027", "Ley Tarifaria 2027 y cambios fiscales (sin número publicado)", "2026-12-03", "Legislatura de la Ciudad de Buenos Aires", "02", ["ind", "com"],
+     "Sube 25% el tope de facturación de la exención de Ingresos Brutos a la industria y baja los anticipos de los locales gastronómicos para enero a marzo de 2027.",
+     "https://www.letrap.com.ar/politica/legislatura-portena-el-oficialismo-acordo-recortes-y-la-baja-impuestos-lla-aprobar-el-presupuesto-n5428732"),
     ("02-ley-6948", "Ley 6948", "2026-05-19", "Legislatura de la Ciudad de Buenos Aires", "02", ["com", "ind", "cons"],
      "Modifica las alícuotas de Ingresos Brutos por tramos de facturación.",
      "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/855152"),
@@ -292,6 +295,19 @@ NORMAS = [
     ("c-neuquen-tarifaria-2026", "Ordenanza Tarifaria 2026", "2025-12-04", "Concejo Deliberante de Neuquén", "c:neuquen", ["com", "ind", "ene"],
      "Elimina las tasas de Residuos Urbanos y Forestal-Habitacional, que pagaban comercios, industrias y empresas petroleras.",
      "https://www.noticiasnqn.com.ar/noticias/2025/12/04/324414-el-deliberante-aprobo-el-presupuesto-y-tarifaria-2026-con-fuerte-foco-en-obras-y-alivio-fiscal"),
+    # Carga mensual 2026-12
+    ("c-bahia-blanca-ord-22423", "Ordenanza 22.423", "2026-07-23", "Concejo Deliberante de Bahía Blanca", "c:bahia-blanca", ["ind", "agro"],
+     "Exime a Fertil Pampa por ocho años de la Tasa por Inspección de Seguridad e Higiene y de los Derechos de Construcción de su planta de amoníaco y urea.",
+     "https://sibom.slyt.gba.gob.ar/bulletins/15505/contents/2425723"),
+    ("c-lujan-de-cuyo-ord-15214", "Ordenanza 15.214", "2026-07-07", "Concejo Deliberante de Luján de Cuyo", "c:lujan-de-cuyo", ["com", "ind"],
+     "Modifica la Tarifaria 2026: suma rubros al derecho de Inspección y Control de Seguridad, Higiene y Salubridad y fija el derecho por estructura de antenas.",
+     "https://www.mendozapost.com/politica/antenas-reservas-y-cultura-lujan-actualiza-el-codigo-tarifario/"),
+    ("c-trelew-tarifaria-2027", "Ordenanza Tarifaria 2027 (sin número publicado)", "2026-11-27", "Concejo Deliberante de Trelew", "c:trelew", TODOS,
+     "Sube el módulo tributario a $30.000 en el primer semestre y $32.000 en el segundo y exime de las tasas del registro ambiental.",
+     "https://cholilaonline.ar/2026/11/tarifaria-2027-en-trelew-impuestos-descuentos-concejo-deliberante.html"),
+    ("c-neuquen-tarifaria-2027", "Ordenanza Tarifaria 2027 (sin número publicado)", "2026-12", "Concejo Deliberante de Neuquén", "c:neuquen", ["com", "ind"],
+     "Tributos actualizados por IPC; mantiene Habilita Gratis y mejora los descuentos por cantidad de empleados declarados.",
+     "https://www.noticiasnqn.com.ar/noticias/2026/12/03/363320-neuquen-definio-como-invertira-sus-recursos-en-2027-obras-transporte-y-beneficios-impositivos"),
 ]
 
 # Funcionarios que regulan cada rubro en cada provincia: (área, cargo, nombre o None si solo se conoce el organismo, fuente).

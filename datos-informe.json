@@ -1,7 +1,7 @@
 {
  "web": "Mapa del Poder Argentino",
  "version": "1.3",
- "generado": "2026-12-02T11:50:13-03:00",
+ "generado": "2026-12-05T15:22:55-03:00",
  "indicadores": [
   {
    "id": "normas-mes-buenos-aires",
@@ -93,7 +93,7 @@
   {
    "id": "normas-mes-chubut",
    "nombre": "Normas nuevas para empresas: Chubut",
-   "valor": 0,
+   "valor": 1,
    "unidad": "normas",
    "fecha_dato": "2026-11-30",
    "periodo": "2026-11",
@@ -383,6 +383,27 @@
  ],
  "novedades": [
   {
+   "id": "2026-12-03-02-tarifaria-2027",
+   "fecha_dato": "2026-12-03",
+   "titulo": "CABA: Ley Tarifaria 2027 y cambios fiscales",
+   "resumen": "Sube 25% el tope de facturación de la exención de Ingresos Brutos a la industria y baja los anticipos de los locales gastronómicos para enero a marzo de 2027. Emisor: Legislatura de la Ciudad de Buenos Aires. Sin número publicado todavía.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "CABA",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria",
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.letrap.com.ar/politica/legislatura-portena-el-oficialismo-acordo-recortes-y-la-baja-impuestos-lla-aprobar-el-presupuesto-n5428732"
+  },
+  {
    "id": "2026-12-01-50-impositiva-2027",
    "fecha_dato": "2026-12-01",
    "titulo": "Mendoza: Ley Impositiva 2027",
@@ -442,6 +463,24 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/comunicacion/comunicacion-a-8512-2026/"
+  },
+  {
+   "id": "2026-11-27-c-trelew-tarifaria-2027",
+   "fecha_dato": "2026-11-27",
+   "titulo": "Trelew: Ordenanza Tarifaria 2027",
+   "resumen": "Sube el módulo tributario a $30.000 en el primer semestre y $32.000 en el segundo y exime de las tasas del registro ambiental. Emisor: Concejo Deliberante de Trelew. Sin número publicado todavía.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Chubut",
+    "localidad": "Trelew",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://cholilaonline.ar/2026/11/tarifaria-2027-en-trelew-impuestos-descuentos-concejo-deliberante.html"
   },
   {
    "id": "2026-11-26-62-impositiva-2027",
