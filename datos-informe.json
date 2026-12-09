@@ -1,7 +1,7 @@
 {
  "web": "Mapa del Poder Argentino",
  "version": "1.3",
- "generado": "2026-12-05T15:22:55-03:00",
+ "generado": "2026-12-09T11:51:33-03:00",
  "indicadores": [
   {
    "id": "normas-mes-buenos-aires",
@@ -383,6 +383,92 @@
  ],
  "novedades": [
   {
+   "id": "2026-12-09-ar-rg-5933",
+   "fecha_dato": "2026-12-09",
+   "titulo": "Nación: RG ARCA 5933/2026",
+   "resumen": "Incorpora la devolución del IVA a exportadores a la disposición de créditos aduaneros (RG 3962) y fija porcentajes de afectación de 20%, 30% y 40% para exportadores que no son mipymes, desde el 11/01/2027. Emisor: ARCA.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Agro",
+    "Industria",
+    "Minería",
+    "Energía"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion-general/resolucion-general-5933-2026/"
+  },
+  {
+   "id": "2026-12-09-ar-rg-5932",
+   "fecha_dato": "2026-12-09",
+   "titulo": "Nación: RG ARCA 5932/2026",
+   "resumen": "Permite a los exportadores destinar la devolución del IVA por exportaciones a la cuenta aduanera del SIM para pagar IVA y percepciones de IVA y Ganancias de importaciones definitivas, desde el 11/01/2027. Emisor: ARCA.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Agro",
+    "Industria",
+    "Minería",
+    "Energía"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion-general/resolucion-general-5932-2026/"
+  },
+  {
+   "id": "2026-12-09-ar-rg-5931",
+   "fecha_dato": "2026-12-09",
+   "titulo": "Nación: RG ARCA 5931/2026",
+   "resumen": "Autoriza la ampliación de la zona franca minorista de Puerto Iguazú en Posadas, dentro del Centro de Frontera Posadas-Encarnación, y fija los límites de las zonas primarias aduaneras. Emisor: ARCA.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351494/20261209"
+  },
+  {
+   "id": "2026-12-03-ar-res-mec-2101-2026",
+   "fecha_dato": "2026-12-03",
+   "titulo": "Nación: Resolución ME 2101/2026",
+   "resumen": "Actualiza el régimen de Declaraciones Juradas de Venta al Exterior de productos agrícolas: reduce la lista de productos, cuenta como hábiles los días de operatoria de Chicago y lo integra con el registro de contratos de la RG ARCA 5872. Emisor: Ministerio de Economía (Secretaría de Agricultura, Ganadería y Pesca).",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Agro"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion/resolucion-2101-2026/"
+  },
+  {
    "id": "2026-12-03-02-tarifaria-2027",
    "fecha_dato": "2026-12-03",
    "titulo": "CABA: Ley Tarifaria 2027 y cambios fiscales",
@@ -404,10 +490,32 @@
    "url": "https://www.letrap.com.ar/politica/legislatura-portena-el-oficialismo-acordo-recortes-y-la-baja-impuestos-lla-aprobar-el-presupuesto-n5428732"
   },
   {
+   "id": "2026-12-01-ar-res-enrge-998-2026",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Nación: Resolución ENRGE 998/2026",
+   "resumen": "Nuevos requisitos para reconocer organismos de certificación de productos de gas, que admiten certificaciones extranjeras y normas internacionales; deroga la Resolución ENARGAS 138/95. Emisor: Ente Nacional Regulador del Gas y la Electricidad.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Energía",
+    "Industria",
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion/resolucion-998-2026/"
+  },
+  {
    "id": "2026-12-01-50-impositiva-2027",
    "fecha_dato": "2026-12-01",
    "titulo": "Mendoza: Ley Impositiva 2027",
-   "resumen": "Ley Impositiva 2027 de la provincia, sancionada junto con la Ley de Avalúo y el Presupuesto 2027. Emisor: Legislatura de Mendoza. Sin número publicado todavía.",
+   "resumen": "Ley Impositiva 2027: baja la alícuota general de Sellos de 1% a 0,75% y actualiza los topes de facturación de las categorías de Ingresos Brutos; sancionada junto con la Ley de Avalúo y el Presupuesto 2027. Emisor: Legislatura de Mendoza. Sin número publicado todavía.",
    "tipo": "norma",
    "eje": "Política nacional",
    "alcance": {
@@ -419,7 +527,7 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.elsol.com.ar/mendoza/el-senado-aprobo-el-presupuesto-2027-y-las-leyes-impositivas-que-envio-cornejo/"
+   "url": "https://blogdelcontador.com.ar/impuestos-mendoza-2027-ley-impositiva-sellos-descuentos-cumplidores/"
   },
   {
    "id": "2026-11-30-ar-rg-5930",
@@ -481,6 +589,26 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://cholilaonline.ar/2026/11/tarifaria-2027-en-trelew-impuestos-descuentos-concejo-deliberante.html"
+  },
+  {
+   "id": "2026-11-26-ar-res-me-2027-2026",
+   "fecha_dato": "2026-11-26",
+   "titulo": "Nación: Resolución ME 2027/2026",
+   "resumen": "Aprueba la adhesión al RIGI, como proyecto de exportación estratégica de largo plazo, de Argentina LNG (MIDCO ARLNG I SA y UPCO ARLNG I SA). Emisor: Ministerio de Economía.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Energía"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion/resolucion-2027-2026/"
   },
   {
    "id": "2026-11-26-62-impositiva-2027",
@@ -580,6 +708,24 @@
    "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/19/361440-la-legislatura-aprobo-seis-leyes-y-avanzo-con-la-creacion-de-medidas-vinculadas-a-la-proteccion-de-tierras-productivas"
   },
   {
+   "id": "2026-11-18-58-ley-3589",
+   "fecha_dato": "2026-11-18",
+   "titulo": "Neuquén: Ley 3589",
+   "resumen": "Ley Impositiva 2027: elimina las alícuotas de Ingresos Brutos de 2,5% y 3,5%, da un crédito fiscal de hasta 20% a los cumplidores y exime de Sellos a préstamos personales y microcréditos. Emisor: Legislatura de Neuquén.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Neuquén",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://blogdelcontador.com.ar/leyes-impositivas-2027-provincias-sancionadas-en-tramite/"
+  },
+  {
    "id": "2026-11-18-58-ley-3588",
    "fecha_dato": "2026-11-18",
    "titulo": "Neuquén: Ley 3588",
@@ -596,24 +742,6 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.rionegro.com.ar/politica/neuquen-aprobo-la-reforma-tributaria-que-cambia-en-2027-4806184/"
-  },
-  {
-   "id": "2026-11-18-58-impositiva-2027",
-   "fecha_dato": "2026-11-18",
-   "titulo": "Neuquén: Ley Impositiva 2027",
-   "resumen": "Ley Impositiva 2027: elimina las alícuotas de Ingresos Brutos de 2,5% y 3,5%, da un crédito fiscal de hasta 20% a los cumplidores y exime de Sellos a préstamos personales y microcréditos. Emisor: Legislatura de Neuquén. Sin número publicado todavía.",
-   "tipo": "norma",
-   "eje": "Política nacional",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Neuquén",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.neuqueninforma.gob.ar/amp/noticias/2026/11/20/267591-se-aprobo-la-reforma-tributaria-impulsada-por-figueroa-con-mas-beneficios-para-quienes-cumplen"
   },
   {
    "id": "2026-11-18-14-ley-11160",
