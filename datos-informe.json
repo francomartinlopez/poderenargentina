@@ -1,7 +1,7 @@
 {
  "web": "Mapa del Poder Argentino",
  "version": "1.3",
- "generado": "2026-12-09T11:51:33-03:00",
+ "generado": "2026-12-16T11:50:27-03:00",
  "indicadores": [
   {
    "id": "normas-mes-buenos-aires",
@@ -238,7 +238,7 @@
   {
    "id": "normas-mes-rio-negro",
    "nombre": "Normas nuevas para empresas: Río Negro",
-   "valor": 1,
+   "valor": 0,
    "unidad": "normas",
    "fecha_dato": "2026-11-30",
    "periodo": "2026-11",
@@ -382,6 +382,139 @@
   }
  ],
  "novedades": [
+  {
+   "id": "2026-12-12-26-obligaciones-tributarias-2027",
+   "fecha_dato": "2026-12-12",
+   "titulo": "Chubut: Ley de Obligaciones Tributarias 2027",
+   "resumen": "Mantiene las alícuotas de Ingresos Brutos, crea una alícuota de 7,5% para comisiones y tercerizaciones comerciales, actualiza Inmobiliario, Sellos y multas y reduce las tasas retributivas de 426 a 382. Emisor: Legislatura de Chubut. Sin número publicado todavía.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Chubut",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://legislaturadelchubut.gob.ar/2026/12/12/se-aprobaron-los-presupuestos-de-los-tres-poderes-del-estado-para-el-ejercicio-2027/"
+  },
+  {
+   "id": "2026-12-12-26-codigo-fiscal-2027",
+   "fecha_dato": "2026-12-12",
+   "titulo": "Chubut: Reforma del Código Fiscal",
+   "resumen": "Reforma el Código Fiscal: amplía exenciones de Sellos, calcula el sellado de los alquileres sobre el monto inicial del contrato y centraliza las multas en la ARECH. Emisor: Legislatura de Chubut. Sin número publicado todavía.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Chubut",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://cholilaonline.ar/2026/12/legislatura-chubut-presupuesto-2027-codigo-fiscal-obligaciones-tributarias.html"
+  },
+  {
+   "id": "2026-12-11-ar-rgc-5935",
+   "fecha_dato": "2026-12-11",
+   "titulo": "Nación: RG Conjunta 5935/2026",
+   "resumen": "Unifica en un trámite digital la inscripción de sociedades y otras entidades en la IGJ, la asignación de la CUIT y el registro de sus modificaciones; se aplica desde la fecha que fije la IGJ. Emisor: IGJ y ARCA.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion-general-conjunta/resolucion-general-conjunta-5935-2026/"
+  },
+  {
+   "id": "2026-12-11-ar-rg-5934",
+   "fecha_dato": "2026-12-11",
+   "titulo": "Nación: RG ARCA 5934/2026",
+   "resumen": "Adelanta al 23/12/2026 los vencimientos del 24 y el 29 de diciembre: IVA (CUIT terminadas en 8 y 9), impuestos internos a los cigarrillos y segundo anticipo de diciembre del impuesto a los combustibles. Emisor: ARCA.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion-general/resolucion-general-5934-2026/"
+  },
+  {
+   "id": "2026-12-10-ar-res-me-2131-2026",
+   "fecha_dato": "2026-12-10",
+   "titulo": "Nación: Resolución ME 2131/2026",
+   "resumen": "Cambia la integración del Comité Evaluador de Proyectos del RIGI (Cancillería, Legal y Técnica y las secretarías de Producción, Infraestructura, Energía, Minería y Política Económica, entre otras). Emisor: Ministerio de Economía.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Energía",
+    "Minería",
+    "Industria",
+    "Construcción"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/aviso_351584.pdf"
+  },
+  {
+   "id": "2026-12-10-62-ley-5934",
+   "fecha_dato": "2026-12-10",
+   "titulo": "Río Negro: Ley 5934",
+   "resumen": "Ley Impositiva 2027: mantiene las alícuotas de Ingresos Brutos, limita a 30% la suba de Automotor e Inmobiliario y da descuentos a las pymes de parques industriales que pagan en término. Emisor: Legislatura de Río Negro.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Río Negro",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://blogdelcontador.com.ar/rio-negro-ley-impositiva-2027-tope-30-inmobiliario-automotor/"
+  },
+  {
+   "id": "2026-12-10-62-ley-5917",
+   "fecha_dato": "2026-12-10",
+   "titulo": "Río Negro: Ley 5917",
+   "resumen": "Extiende a las motos nuevas de concesionarios oficiales la base imponible presunta de Ingresos Brutos, no menor al 15% del valor de venta. Emisor: Legislatura de Río Negro.",
+   "tipo": "norma",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Río Negro",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://blogdelcontador.com.ar/rio-negro-ley-impositiva-2027-tope-30-inmobiliario-automotor/"
+  },
   {
    "id": "2026-12-09-ar-rg-5933",
    "fecha_dato": "2026-12-09",
@@ -609,24 +742,6 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.cira.org.ar/es/servicios/normativas-servicios/resolucion/resolucion-2027-2026/"
-  },
-  {
-   "id": "2026-11-26-62-impositiva-2027",
-   "fecha_dato": "2026-11-26",
-   "titulo": "Río Negro: Ley Impositiva 2027",
-   "resumen": "Ley Impositiva 2027: mantiene las alícuotas de Ingresos Brutos y actualiza 30% Automotor e Inmobiliario; se aprobó también la reforma de la base de cálculo de Ingresos Brutos. Emisor: Legislatura de Río Negro. Sin número publicado todavía.",
-   "tipo": "norma",
-   "eje": "Política nacional",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Río Negro",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.adnsur.com.ar/politica/rio-negro-aprobo-el-presupuesto-2027-con-el-voto-del-peronismo-sorista-y-el-rechazo-del-sector-de-donate_a6b09d7780c00c3cae3d1beae"
   },
   {
    "id": "2026-11-25-ar-rg-5928",
@@ -1021,26 +1136,22 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://eleconomista.com.ar/energia/el-gobierno-pone-venta-dos-gigantes-electricos-centrales-privatizara-cuanto-controla-estado-n98462"
-  },
+  }
+ ],
+ "agenda": [
   {
-   "id": "2026-09-14-ar-bcra-a8481",
-   "fecha_dato": "2026-09-14",
-   "titulo": "Nación: Comunicación A 8481",
-   "resumen": "Actualiza el texto ordenado de Exterior y Cambios. Emisor: BCRA.",
-   "tipo": "norma",
+   "fecha": "2027-02-14",
+   "evento": "Elecciones provinciales en Neuquén",
    "eje": "Política nacional",
    "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
+    "nivel": "provincia",
+    "provincia": "Neuquén",
     "localidad": "",
     "pais": "Argentina"
    },
    "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8481.pdf"
+   "url": "https://www.c5n.com/politica/elecciones-2027-que-provincias-ya-confirmaron-el-desdoblamiento-sus-comicios-n254537"
   }
  ],
- "agenda": [],
  "faltantes": []
 }
